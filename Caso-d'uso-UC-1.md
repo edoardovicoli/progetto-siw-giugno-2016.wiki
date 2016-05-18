@@ -1,5 +1,6 @@
 ###Consulta offerta
-Attore primario: utente non registrato
+
+######Attore primario: utente non registrato
 Scenario principale di successo:
 * L'utente consulta l'elenco delle tipologie di esame
 * L'utente sceglie una tipologia di esame e ne richiede i dettagli 
