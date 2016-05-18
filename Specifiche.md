@@ -1,4 +1,3 @@
-##Specifiche
 Si vuole realizzare un sistema informativo su Web per la **prenotazione degli esami medici di una piccola clinica.**
 Oltre agli utenti occasionali, due tipologie di attori interagiscono con il sistema: i **pazienti** e l'**amministrazione**
 Un **paziente** può svolgere le seguenti operazioni (è possibile introdurne altre):
