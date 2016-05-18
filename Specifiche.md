@@ -17,9 +17,11 @@ Ogni tipologia di esame ha inoltre un insieme di prerequisiti che (per semplicit
 
 #######esempio prerequisiti
 * {<"digiuno 12", "il paziente deve essere a digiuno da dodici ore">, <"no pregnant", "paziente non può essere una donna in gravidanza">}
+
 (Per semplicità) ogni tipologia di esame ha un insieme di indicatori per i risultati
 esempio risultati per la tipologia "esame del sangue"
 * {"emoglobina", "colesterolo LDL",etc.}
+
 Per ogni esame è necessario riportare, oltre al paziente, la data di prenotazione (con data e ora in cui è stata effettuata la prenotazione), la data in cui è stato effettuato l'esame, il nome del medico che ha condotto l'esame.
 
 Per ogni medico è necessario gestire: nome, cognome, specializzazione.
