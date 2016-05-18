@@ -3,6 +3,7 @@ Oltre agli utenti occasionali, due tipologie di attori interagiscono con il sist
 Un **paziente** può svolgere le seguenti operazioni (è possibile introdurne altre):
 * Consultazione tipologie di esami offerti dalle clinica
 * Consultazione dei risultati di un proprio esame
+
 L'**amministrazione** può svolgere le seguenti operazioni:
 * Inserimento di una tipologia di esame 
 * Inserimento di un esame
